@@ -143,6 +143,8 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.stock_env
+stock_env/
 
 # Spyder project settings
 .spyderproject
